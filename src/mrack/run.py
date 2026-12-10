@@ -138,7 +138,7 @@ def mrackcli(ctx, mrack_config, provisioning_config, db_file, debug):
 @mrackcli.command()
 @click.pass_context
 @click.option("-m", "--metadata", type=click.Path(exists=True))
-@click.option("-p", "--provider", default="openstack")
+@click.option("-p", "--provider", default="aws")
 @async_run
 async def up(ctx, metadata, provider):  # pylint: disable=invalid-name
     """Provision hosts.

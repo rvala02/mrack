@@ -25,8 +25,11 @@ This is then combined with provisioning configuration where each provider has
 defined meaning for `role`, `group`, `os` params which e.g. translates to
 flavors, images, ...
 
+When no provider is set in the provisioning configuration or metadata,
+`mrack up` defaults to AWS.
+
 ```yaml
-provider: openstack  # default provider
+provider: openstack  # explicit default for this configuration
 openstack:
   images:
     fedora-30: Fedora-Cloud-Base-30-compose-latest
